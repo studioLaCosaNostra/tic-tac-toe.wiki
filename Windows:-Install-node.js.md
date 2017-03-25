@@ -14,6 +14,6 @@ After restart you should can run node in command line.
 
 ![](http://i.imgur.com/AEAy8FV.png)
 
-2. Type node -e console.log('hello')
+2. Type `node -e console.log('hello')`
 
 ![](http://i.imgur.com/JST7ZRV.png)
